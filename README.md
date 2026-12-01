@@ -26,7 +26,7 @@ Prerequisites for success:
 ### Windows Dependencies
 
 * `python3` ([https://www.python.org/downloads/windows/](https://www.python.org/downloads/windows/))
-* CAN driver ([Kvaser](https://www.kvaser.com/developer/canlib-sdk/), [PCAN](https://www.peak-system.com/PCAN-USB.199.0.html?&L=1), etc.)
+* CAN driver ([Kvaser](https://www.kvaser.com/developer/canlib-sdk/), [PCAN](https://www.peak-system.com/PCAN-USB.199.0.html?&L=1), [CANsub](https://pypi.org/project/python-can-cansub/), etc.)
 
 ### Python 3 Dependencies
 
